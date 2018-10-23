@@ -147,18 +147,16 @@ Router
   </h3>
 </li>
 <li>
-
-    Webpack
-  </li>
-  <li>
-      Browserify
-    </li>
-    <li>
-        nvm
+Webpack
 </li>
 <li>
-
-  <h3>
+Browserify
+</li>
+<li>
+nvm
+</li>
+<li>
+<h3>
   Deployment
   </h3>
 </li>
