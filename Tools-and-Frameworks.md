@@ -161,8 +161,7 @@ nvm
   </h3>
 </li>
 <li>
-
-    AWS
+AWS
   </li>
   <li>
       Digital Ocean
