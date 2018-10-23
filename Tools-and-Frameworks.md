@@ -115,22 +115,30 @@ Angular is a platform that makes it easy to build applications with the web. Ang
             </h3>
           </li>
           <li>
-            git
+            <b>git</b>: is a version-control system for tracking changes in computer files and coordinating work on those files among multiple people. It is primarily used for source-code management in software development, but it can be used to keep track of changes in any set of files.
           </li>
           <li>
-            git basics
+            <b>git basics</b>: Here are the <a href="https://git-scm.com/book/en/v2/Getting-Started-Git-Basics"> Git Basics </a> according to Git.
           </li>
           <li>
-            git gotchas
+            <b>git gotchas</b>: Here are a list of common git problems according to <a href="https://www.codementor.io/citizen428/git-tutorial-10-common-git-problems-and-how-to-fix-them-aajv0katd">codementor.io</a>
 </li>
 <li>
-  why do people refer to "the SHA-1"?
+  <b>why do people refer to "the SHA-1"?</b>: SHA-1 is a cryptographic hash function which takes an input and produces a 160 bit hash value known as a message digest, typically rendered as a hexadecimal number, 40 digits long. SHA-1 has not been considered secure since 2005. In the context of Git <i>Git stores all data in “objects.” Each object is named after the SHA-1 hash of its contents, and objects refer to each other by their SHA-1 hashes. If two distinct objects have the same hash, this is known as a collision. Git can only store one half of the colliding pair, and when following a link from one object to the colliding hash name, it can’t know which object the name was meant to point to.
+<br>
+Two objects colliding accidentally is exceedingly unlikely. If you had five million programmers each generating one commit per second, your chances of generating a single accidental collision before the Sun turns into a red giant and engulfs the Earth is about 50%.
+</i>
+<br>
+and here is a link to the github blog that explains what happened in March 2017. 
+<br>
+<a href="https://blog.github.com/2017-03-20-sha-1-collision-detection-on-github-com/">SHA-1 collision detection on GitHub.com</a>
+
 </li>
 <li>
-  merge vs rebase debate. where do you stand?
+  <b>merge vs rebase debate. where do you stand?</b>: Currently, the debate between merge and rebase is very controversial. <a href="https://www.atlassian.com/git/articles/git-team-workflows-merge-or-rebase"> merge vs rebase </a>
 </li>
 <li>
-  GitHub
+  <b>GitHub</b>: GitHub Inc. is a web-based hosting service for version control using Git. It is mostly used for computer code. It offers all of the distributed version control and source code management functionality of Git as well as adding its own features.
 </li>
 <li>
 
