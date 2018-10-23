@@ -37,10 +37,10 @@ nodemon does not require any additional changes to your code or method of develo
 
  </li>
  <li>
-Middleware
+<b>Middleware</b>: According to <a href="https://expressjs.com/en/guide/using-middleware.html"> ExpressJS </a>, <i>Middleware functions are functions that have access to the request object (req), the response object (res), and the next middleware function in the application’s request-response cycle. The next middleware function is commonly denoted by a variable named next.</i>
  </li>
  <li>
-Router
+<b>Router</b>: <a href="https://expressjs.com/en/guide/routing.html">Routing refers to how an application’s endpoints (URIs) respond to client requests. </a>
  </li>
 <li>
 <h3>
