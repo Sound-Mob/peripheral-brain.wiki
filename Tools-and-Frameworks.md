@@ -1,7 +1,7 @@
 <h3>Server</h3>
 <ul>
  <li>
-Node
+Node : Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code outside of a browser.
  </li>
  <li>
 what is a server?
