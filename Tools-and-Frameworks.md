@@ -73,40 +73,41 @@ D3 is not a monolithic framework that seeks to provide every conceivable feature
   <b>JSX</b>: JSX is a syntax extension to Javascript. It is recommended to use JSX with react to describe what the UI should look like. Although it might look like a template language, it comes with the full power of Javascript. JSX produces React Elements. <a href="https://reactjs.org/docs/introducing-jsx.html">JSX</a>
 </li>
 <li>
-    Angular
+    <h3>Angular</h3>
 </li>
 <li>
-    What Is Angular?
+    <b>What Is Angular?</b>: 
+Angular is a platform that makes it easy to build applications with the web. Angular combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges. Angular empowers developers to build applications that live on the web, mobile, or the desktop
   </li>
   <li>
-      Ionic
+      <b>Ionic</b>: The open source <a href="https://ionicframework.com/what-is-ionic">Ionic Framework</a> features a rich library of front-end building blocks and UI components that make it easy to design beautiful, high-performance mobile and Progressive Web Apps using web tech like HTML, CSS and Javascript.
 </li>
     <li>
         <b>compare React vs Angular</b>: This is an extremely lengthy topic, here instead is a very recent article detailing the differences between <a href="https://appinventiv.com/blog/react-vs-angular">Angular and React.</a> 
       </li>
       <li>
-          Angular 1.x vs Angular 2
+          <b>Angular 1.x vs Angular 2</b>: The biggest change from Angular1 to Angular 2++ is typescript, which is a superset of Javascript, giving angular a compile phase to help catch errors before they ever get into run time.
         </li>
         <li>
-          Typescript
+          <b>Typescript</b>: Superset of Javascript, primarily provides optional static typing, classes and interfaces. Catch errors as you TYPE! 
         </li>
         <li>
-          Backbone
+          <h3>Backbone</h3>
         </li>
         <li>
-          what is Backbone?
+          <b>what is Backbone?</b>: According to <a href="backbonejs.org">BackboneJS.org</a> Backbone gives structure to web applications by providing models with key-value bindings and custom events, collections with a rich API of enumerable functions, views with declaritive event handling, and connects it all to your existing API over a restful JSON interface.
         </li>
         <li>
-          why Backbone is useful, why it might suck
+          <b>why Backbone is useful, why it might suck</b>: Backbone applications take up a big portion of the existing internet, new developers should touch backbone at least to familiarize themselves with how it works and why things have changed and moved away from it.
         </li>
         <li>
-            Ember
+          <h3>  Ember </h3>
           </li>
           <li>
             what is Ember?
           </li>
           <li>
-            why Ember is useful, why it might suck
+            <b>why Ember is useful, why it might suck</b> <a href="https://ionicframework.com/what-is-ionic">EmberJS</a> is a framework used by companies like Microsoft, Netflix, Heroku. It is an open-source web framework based on the MVVM pattern. It allows developers to create SAP web applications by incorporating common idioms and best practices into the framework. Here is a list of it's pros and cons. <a href="https://www.slant.co/versus/34/10513/~ember-js_vs_react"> Ember v React </a>
           </li>
           <li>
             <h3>
