@@ -104,10 +104,10 @@ Angular is a platform that makes it easy to build applications with the web. Ang
           <h3>  Ember </h3>
           </li>
           <li>
-            what is Ember?
+            <b>what is Ember?</b>: <a href="https://ionicframework.com/what-is-ionic">EmberJS</a> is a framework used by companies like Microsoft, Netflix, Heroku. It is an open-source web framework based on the MVVM pattern. It allows developers to create SAP web applications by incorporating common idioms and best practices into the framework.
           </li>
           <li>
-            <b>why Ember is useful, why it might suck</b> <a href="https://ionicframework.com/what-is-ionic">EmberJS</a> is a framework used by companies like Microsoft, Netflix, Heroku. It is an open-source web framework based on the MVVM pattern. It allows developers to create SAP web applications by incorporating common idioms and best practices into the framework. Here is a list of it's pros and cons. <a href="https://www.slant.co/versus/34/10513/~ember-js_vs_react"> Ember v React </a>
+            <b>why Ember is useful, why it might suck</b>  Here is a list of it's pros and cons. <a href="https://www.slant.co/versus/34/10513/~ember-js_vs_react"> Ember v React </a>
           </li>
           <li>
             <h3>
