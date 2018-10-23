@@ -1,15 +1,17 @@
 <ul>
 <li>
-What does "ACID compliant" mean?
+What does "ACID compliant" mean? It means that your database follows a guide line that does not allow for inconsistency, and that all changes to the database happen either all at once or not at all. 
 </li>
 <li>
-Database transactions
+Database transactions 
+a database transaction is a logical unit that is independently executed for data retrieval and updates
 </li>
 <li>
-Migrations
+Migrations***
 </li>
 <li>
 ORMs
+Object-relation-mapping is a programming technique for converting data between incompatible type systems using object-oriented programming languages
 </li>
 <li>
 SQL databases
@@ -18,10 +20,12 @@ SQL databases
 Popular SQL databases and their differences
 </li>
 <li>
-mySQL
+mySQL 
+mySQL is an open source relational database management system(not ACID-compliant)
 </li>
 <li>
 PostgreSQL
+PostgreSQL is an object-relational database system extends the SQL language (ACID- compliant)
 </li>
 <li>
 Oracle
