@@ -59,9 +59,6 @@ Router
   <li>
     compare React vs Angular
   </li>
-</ul>
-
-
 <li>
   React Native
 </li>
@@ -76,8 +73,7 @@ Router
   </li>
   <li>
       Ionic
-
-    </li>
+</li>
     <li>
         compare React vs Angular
       </li>
