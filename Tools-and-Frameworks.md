@@ -59,16 +59,18 @@ D3 is not a monolithic framework that seeks to provide every conceivable feature
     <h3> React </h3>
   </li>
   <li>
-    what is React?
+    <b>what is React?</b>: React is a javascript library used for building user interfaces. It is maintained by Facebook and a community of developers and companies. It can be used as a base in the development of single-page or mobile applications.
   </li>
   <li>
-    compare React vs Angular
+    <b>compare React vs Angular</b>: This is an extremely lengthy topic, here instead is a very recent article detailing the differences between <a href="https://appinventiv.com/blog/react-vs-angular">Angular and React.</a> 
   </li>
 <li>
-  React Native
+  <b>React Native</b>: According to <a href="https://facebook.github.io/react-native/"> React Native </a> <i> React Native lets you build mobile apps using only JavaScript. It uses the same design as React, letting you compose a rich mobile UI from declarative components. With React Native, you don't build a "mobile web app", an "HTML5 app", or a "hybrid app". You build a real mobile app that's indistinguishable from an app built using Objective-C or Java. React Native uses the same fundamental UI building blocks as regular iOS and Android apps. You just put those building blocks together using JavaScript and React. </i>
+
+
 </li>
 <li>
-  JSX
+  <b>JSX</b>: JSX is a syntax extension to Javascript. It is recommended to use JSX with react to describe what the UI should look like. Although it might look like a template language, it comes with the full power of Javascript. JSX produces React Elements. <a href="https://reactjs.org/docs/introducing-jsx.html">JSX</a>
 </li>
 <li>
     Angular
@@ -80,7 +82,7 @@ D3 is not a monolithic framework that seeks to provide every conceivable feature
       Ionic
 </li>
     <li>
-        compare React vs Angular
+        <b>compare React vs Angular</b>: This is an extremely lengthy topic, here instead is a very recent article detailing the differences between <a href="https://appinventiv.com/blog/react-vs-angular">Angular and React.</a> 
       </li>
       <li>
           Angular 1.x vs Angular 2
