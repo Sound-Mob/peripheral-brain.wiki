@@ -1,37 +1,40 @@
 <h3>Server</h3>
 <ul>
  <li>
-<b>Node</b> : Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code outside of a browser.
+<h4>Node</h4> 
  </li>
  <li>
-<b>what is a server?</b> : In computing, a server is a computer program or a device that provides functionality for other programs or devices, called "clients". This architecture is called the client–server model, and a single overall computation is distributed across multiple processes or devices.
+<b>what is a server?</b> In computer science, a server is a a software program, or the computer on which that program runs, that provides a specific kind of service to client software running on the same computer or other computers on a network. ... It is a major element of modern operating system and network design.
  </li>
  <li>
-what is Node?
+<b>what is Node?</b> : Node is an open source cross platform javascript runtime environment designed to execute code outside of a browser. 
  </li>
  <li>
-Streams
+<b>Streams</b> : A node stream is a method of transferring large amounts of data on mobile devices or websites by breaking the file or data down into manageable chunks.
  </li>
  <li>
-How does Node compare to other server-side technologies
+<b>How does Node compare to other server-side technologies</b> : NodeJS is known for event driven I/O server-side Javascript environments based on Chrome's V8 Engine. It's advantages vs other server-side technologies? First, it's speed, it uses Javascript on the back end and run's on google's V8 engine which compiles the Javascript directly into machine code making it blazingly fast. Second, NPM modules are an ever increasing source of tools and modules built specifically to work with Node. Third, Node's event driven architecture is useful for real-time applications, ie. chat and games. Since both the front end and back end are written in Javascript, it will sync faster. Fourth, productivity will see an increase since merging the front-end and back-end into a single entity will be efficient. According to a report from PayPal, since switching to NodeJS, they estimated a 2x increase in developer productivity.
  </li>
  <li>
-why Node is useful, why it might suck
+<b>why Node is useful, why it might suck</b>: Please read the above answer, NodeJS's strengths are also its weaknesses. Since it is single threaded it will be hard to take advantage of better hardware ie. multiple cores/processors. The asynchronous nature of NodeJS which is a great strength can also be considered a weakness in the context of CPU intensive tasks that would slow down the process.
  </li>
  <li>
-Useful packages
+<b>Useful packages<b>: Useful packages for NodeJS? Most of these will be found on NPM, this is a strength that node has because there are many developers using it, there will be many developers testing, troubleshooting and group thinking packages that can make everyone's lives easier. In order to find the best packages simply go to NPM and navigate to the highest rated packages, or most downloaded packages and do your own research to determine the if you can use it for your project.
  </li>
  <li>
-Node-inspector
+<b>Node-inspector</b>: According to node-inspector's github it is a debugger interface for Node.js applications that uses the Blink Developer Tools, this is something we will not be using according to the overview on github. <br><i>Since version 6.3, Node.js provides a built-in DevTools-based debugger which mostly deprecates Node Inspector, see e.g. this blog post to get started. The built-in debugger is developed directly by the V8/Chromium team and provides certain advanced features (e.g. long/async stack traces) that are too difficult to implement in Node Inspector.</i>
  </li>
  <li>
-Nodemon
+<b>Nodemon</b>: Nodemon is a tool used to launch node, simply npm install nodemon and you now have a tool that will relaunch your node server when changes are made. The official description of this package is <br> <i> 
+nodemon is a tool that helps develop node.js based applications by automatically restarting the node application when file changes in the directory are detected.
+nodemon does not require any additional changes to your code or method of development. nodemon is a replacement wrapper for node, to use nodemon replace the word node on the command line when executing your script. </i>
  </li>
  <li>
-Express
+<b>Express</b>: According to <a href="expressjs.com">expressjs.com</a> Express is a <i> fast, unopinionated, minimalist web framework for Node.JS </i> 
  </li>
  <li>
-vs. HAPI, Koa, and others
+<b>vs. HAPI, Koa, and others</b>: All three of these frameworks have a lot in common, they can create a server with just a few lines of code and make creating a REST API very simple. Here is a quick summary taken from this article <a href="https://www.airpair.com/node.js/posts/nodejs-framework-comparison-express-koa-hapi">comparing the three.</a> <br> <i> Express is definitely the most popular and most recognized framework of the three. It is almost a reaction to first create a server using Express when starting new development on an application but hopefully now there might be some thought involved whether to use Koa or Hapi as an alternative. Koa shows real promise for the future and is ahead of the pack with embracing ES6 and the web component ideology that the web development community is moving towards. Hapi should be the first consideration for large teams and large projects. It pushes for configuration over code which almost always benefits teams and the re-usability most teams strive towards. </i>
+
  </li>
  <li>
 Middleware
