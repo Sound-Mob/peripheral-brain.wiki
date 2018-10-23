@@ -39,10 +39,11 @@ Middleware
  <li>
 Router
  </li>
+<li>
 <h3>
   Client
 </h3>
-<ul>
+</li>
   <li>
     jQuery
   </li>
