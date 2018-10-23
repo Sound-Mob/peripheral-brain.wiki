@@ -1,10 +1,10 @@
 <h3>Server</h3>
 <ul>
  <li>
-Node : Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code outside of a browser.
+<b>Node</b> : Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code outside of a browser.
  </li>
  <li>
-what is a server?
+<b>what is a server?</b> : In computing, a server is a computer program or a device that provides functionality for other programs or devices, called "clients". This architecture is called the client–server model, and a single overall computation is distributed across multiple processes or devices.
  </li>
  <li>
 what is Node?
