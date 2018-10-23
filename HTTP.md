@@ -22,6 +22,6 @@ AJAX / JSONP: AJAX stands for Asynchronous JavaScript And XML. AJAX allows web p
 ReST (and how it compares to SOAP, Graph, etc.): REST (Representational State Transfer) describes the general rules for how data and services are represented through an API so that other programs will be able to correctly request and receive that data and those services that an API makes available. ReST is an architectural style and SOAP is a protocol, which can technically be used within the ReST system. That said, ReST uses HTTP to communicate while SOAP uses XML.
 </li>
 <li>
-Asynchronous ReST
+Asynchronous ReST: Most ReST-ful communications handle asynchronicity with the use of a callback function. This callback function includes two parameters--response data and error data. Depending on the response, a conditional will either handle an error or process the data on success. 
 </li>
 </ul>
