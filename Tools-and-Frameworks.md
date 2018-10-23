@@ -434,7 +434,6 @@ AWS
       Branch management
     </li>  
     <li>
-      
       <h3>
         Project management
       </h3>
@@ -455,8 +454,7 @@ AWS
       </h3>
     </li>  
     <li>
-        
-                Try / Catch
+        Try / Catch
               </li>  
               <li>
                   Black-box vs white-box
