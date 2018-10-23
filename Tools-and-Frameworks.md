@@ -447,7 +447,6 @@ AWS
     <li>
       MVP
     </li>  
-    
     <li>
       <h3>
         Testing and writing testable code
@@ -460,8 +459,7 @@ AWS
                   Black-box vs white-box
                 </li>  
                 <li>
-                    
-                    Regression testing
+                     Regression testing
                   </li>  
                   <li>
                     Unit testing vs integration testing
@@ -479,8 +477,7 @@ AWS
                             Debugging with Chrome Dev Tools
                           </li>  
                           <li>
-                            
-                    mocha, chai, etc
+                             mocha, chai, etc
                   </li>  
                   <li>
                       can you use these on the fly? no harness or setup provided...
@@ -506,8 +503,7 @@ AWS
                                     </h3>
         </li>  
         <li>
-          
-          Hashing vs encryption
+           Hashing vs encryption
         </li>  
         <li>
             Authentication vs authorization
@@ -575,14 +571,12 @@ AWS
                                   Hash tables
         </li>  
         <li>
-          
-          <h3>
+           <h3>
             Algorithms
           </h3>
         </li>  
         <li>
-            
-            Big-O
+             Big-O
           </li>  
           <li>
               Search
@@ -614,8 +608,7 @@ AWS
                             </h3>
                           </li>  
                           <li>
-                              
-                              Memory
+                               Memory
                             </li>  
                             <li>
                                 Speed of different data storage options
@@ -664,7 +657,6 @@ AWS
         </li>  
         <li>
           What is a cookie?
-
-        </li>
+ </li>
       </ul>
 
